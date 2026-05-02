@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.AssemblyInfo.cs
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\exams 4\bin\Debug\net10.0\exams 4.exe
+C:\Users\user\Desktop\exams 4\bin\Debug\net10.0\exams 4.deps.json
+C:\Users\user\Desktop\exams 4\bin\Debug\net10.0\exams 4.runtimeconfig.json
+C:\Users\user\Desktop\exams 4\bin\Debug\net10.0\exams 4.dll
+C:\Users\user\Desktop\exams 4\bin\Debug\net10.0\exams 4.pdb
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.dll
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\refint\exams 4.dll
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.pdb
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\exams 4.genruntimeconfig.cache
+C:\Users\user\Desktop\exams 4\obj\Debug\net10.0\ref\exams 4.dll
